@@ -33,7 +33,7 @@ Camera capture requires a secure context (HTTPS or localhost) and explicit brows
 
 ## GitHub Pages
 
-The Vite base path is configured as `/aftergloww/` for `kleamor/aftergloww`. Push the reviewed project to that repository's `main` branch. In GitHub, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. The included workflow builds the static site and deploys `dist`; check the Actions run, then visit `https://kleamor.github.io/aftergloww/`.
+The Vite base path is configured as `/aftergloww/` for `kleamor/aftergloww`. The site is published at [https://kleamor.github.io/aftergloww/](https://kleamor.github.io/aftergloww/). Push reviewed updates to `main`; the included workflow builds the static site and deploys `dist` automatically.
 
 Publishing checklist for a Codex/ChatGPT user without VS Code:
 
